@@ -1,6 +1,23 @@
 {
   "versions": [
     {
+      "version": "3.33.23",
+      "date": "2026-12-04",
+      "platforms": {
+        "darwin-universal": "https://downloads.cursor.com/production/2e11a4762cfadb754c867325465bb36973a214ed/darwin/universal/GrokBuild-darwin-universal.dmg",
+        "darwin-x64": "https://downloads.cursor.com/production/2e11a4762cfadb754c867325465bb36973a214ed/darwin/x64/GrokBuild-darwin-x64.dmg",
+        "darwin-arm64": "https://downloads.cursor.com/production/2e11a4762cfadb754c867325465bb36973a214ed/darwin/arm64/GrokBuild-darwin-arm64.dmg",
+        "win32-x64-user": "https://downloads.cursor.com/production/2e11a4762cfadb754c867325465bb36973a214ed/win32/x64/user-setup/CursorUserSetup-x64-3.33.23.exe",
+        "win32-arm64-user": "https://downloads.cursor.com/production/2e11a4762cfadb754c867325465bb36973a214ed/win32/arm64/user-setup/CursorUserSetup-arm64-3.33.23.exe",
+        "win32-x64-system": "https://downloads.cursor.com/production/2e11a4762cfadb754c867325465bb36973a214ed/win32/x64/system-setup/CursorSetup-x64-3.33.23.exe",
+        "win32-arm64-system": "https://downloads.cursor.com/production/2e11a4762cfadb754c867325465bb36973a214ed/win32/arm64/system-setup/CursorSetup-arm64-3.33.23.exe",
+        "win32-x64": "https://downloads.cursor.com/production/2e11a4762cfadb754c867325465bb36973a214ed/win32/x64/system-setup/CursorSetup-x64-3.33.23.exe",
+        "win32-arm64": "https://downloads.cursor.com/production/2e11a4762cfadb754c867325465bb36973a214ed/win32/arm64/system-setup/CursorSetup-arm64-3.33.23.exe",
+        "linux-x64": "https://downloads.cursor.com/production/2e11a4762cfadb754c867325465bb36973a214ed/linux/x64/Cursor-3.33.23-x86_64.AppImage",
+        "linux-arm64": "https://downloads.cursor.com/production/2e11a4762cfadb754c867325465bb36973a214ed/linux/arm64/Cursor-3.33.23-aarch64.AppImage"
+      }
+    },
+    {
       "version": "3.33.17",
       "date": "2026-12-03",
       "platforms": {
