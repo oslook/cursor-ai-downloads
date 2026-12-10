@@ -1,6 +1,23 @@
 {
   "versions": [
     {
+      "version": "3.34.7",
+      "date": "2026-12-10",
+      "platforms": {
+        "darwin-universal": "https://downloads.cursor.com/production/10b615d7de9ede7eac520f24017dcc3f9ac8cdbc/darwin/universal/GrokBuild-darwin-universal.dmg",
+        "darwin-x64": "https://downloads.cursor.com/production/10b615d7de9ede7eac520f24017dcc3f9ac8cdbc/darwin/x64/GrokBuild-darwin-x64.dmg",
+        "darwin-arm64": "https://downloads.cursor.com/production/10b615d7de9ede7eac520f24017dcc3f9ac8cdbc/darwin/arm64/GrokBuild-darwin-arm64.dmg",
+        "win32-x64-user": "https://downloads.cursor.com/production/10b615d7de9ede7eac520f24017dcc3f9ac8cdbc/win32/x64/user-setup/GrokBuildUserSetup-x64-3.34.7.exe",
+        "win32-arm64-user": "https://downloads.cursor.com/production/10b615d7de9ede7eac520f24017dcc3f9ac8cdbc/win32/arm64/user-setup/GrokBuildUserSetup-arm64-3.34.7.exe",
+        "win32-x64-system": "https://downloads.cursor.com/production/10b615d7de9ede7eac520f24017dcc3f9ac8cdbc/win32/x64/system-setup/GrokBuildSetup-x64-3.34.7.exe",
+        "win32-arm64-system": "https://downloads.cursor.com/production/10b615d7de9ede7eac520f24017dcc3f9ac8cdbc/win32/arm64/system-setup/GrokBuildSetup-arm64-3.34.7.exe",
+        "win32-x64": "https://downloads.cursor.com/production/10b615d7de9ede7eac520f24017dcc3f9ac8cdbc/win32/x64/system-setup/GrokBuildSetup-x64-3.34.7.exe",
+        "win32-arm64": "https://downloads.cursor.com/production/10b615d7de9ede7eac520f24017dcc3f9ac8cdbc/win32/arm64/system-setup/GrokBuildSetup-arm64-3.34.7.exe",
+        "linux-x64": "https://downloads.cursor.com/production/10b615d7de9ede7eac520f24017dcc3f9ac8cdbc/linux/x64/Cursor-3.34.7-x86_64.AppImage",
+        "linux-arm64": "https://downloads.cursor.com/production/10b615d7de9ede7eac520f24017dcc3f9ac8cdbc/linux/arm64/Cursor-3.34.7-aarch64.AppImage"
+      }
+    },
+    {
       "version": "3.33.38",
       "date": "2026-12-09",
       "platforms": {
