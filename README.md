@@ -6,9 +6,6 @@
 
 <p align="center"><strong>The most comprehensive official download link for Cursor AI versions on GitHub, making it easy for you to update and choose any version. 🚀</strong></p>
 
-
-
-
 <p align="center">
   <img alt="Linux-Installer" src="https://img.shields.io/badge/Linux-Installer-E95620?style=for-the-badge&">
   <img alt="MacOS-Installer" src="https://img.shields.io/badge/MacOS-Installer-E95620?style=for-the-badge&">
@@ -16,19 +13,82 @@
   <img alt="License" src="https://img.shields.io/badge/License-MIT-blueviolet?style=for-the-badge&">
 </p>
 
-## Featured Sponsors
+<p align="center">
+  <a href="https://cursor.uuid.site/">
+    <strong>🔍 Browse all Cursor versions →</strong>
+  </a>
+</p>
 
-| Logo | Sponsor | Description |
-| :---: | --- | --- |
-| <a href="https://cursor.uuid.site/"><img src="https://cursor.uuid.site/favicon-32x32.png" height="32" alt="Cursor Download Hub logo"></a> | [**Cursor Download Hub**](https://cursor.uuid.site/) | Search the full archived Cursor version history. |
-| <a href="https://runpod.io?ref=2he3wuoa"><img src="https://cdn.prod.website-files.com/69ce570adca53340abab8376/69f0486bcca22c5af188df89_runpod-logo-square-p-2000.webp" height="32" alt="Runpod logo"></a> | [**Runpod**](https://runpod.io?ref=2he3wuoa) | Cloud GPUs for AI workloads. 🎁 Sign up through this link and spend your first $10 on Runpod to receive a one-time credit of $5–$500, with the amount selected at random. |
-| <a href="https://runable.link/david"><img src="https://runable.com/logo_v2_dark.png" height="32" alt="Runable logo"></a> | [**Runable**](https://runable.link/david) | An AI agent that turns prompts into websites, presentations, research reports, images, and videos. |
-| <a href="https://firecrawl.link/david-clzd"><img src="https://firecrawl.vercel.app/brand/firecrawl-logo.png" height="32" alt="Firecrawl logo"></a> | [**Firecrawl**](https://firecrawl.link/david-clzd) | A web data API for AI agents that searches the web, scrapes pages, and crawls websites. 🎁 New users get 10% off for their first purchase |
+## Sponsors
 
+Support this project while reaching developers building with AI.
 
-### Sponsorship and Promotional Partnerships
+### Premier Sponsor
 
-If you’d like to sponsor the project or have your product featured in this README, start a conversation in [GitHub Discussions](https://github.com/oslook/cursor-ai-downloads/discussions).
+<p align="center">
+  <a href="https://github.com/oslook/cursor-ai-downloads/discussions">
+    <img src="./assets/sponsors/premier-placeholder.svg"
+         width="600" alt="Become a Premier Sponsor">
+  </a>
+</p>
+
+### Featured Sponsors
+
+<table>
+  <tr>
+    <td align="center" width="33%">
+      <a href="https://runpod.io?ref=2he3wuoa">
+        <img src="https://cdn.prod.website-files.com/69ce570adca53340abab8376/69f0486bcca22c5af188df89_runpod-logo-square-p-2000.webp"
+             width="64" height="64" alt="Runpod">
+        <br>
+        <strong>Runpod</strong>
+      </a>
+      <br>
+      <sub>Cloud GPUs for AI workloads.</sub>
+      <sub>🎁 Spend first $10 to receive credit of $5–$500</sub>
+    </td>
+    <td align="center" width="33%">
+      <a href="https://runable.link/david">
+        <img src="https://runable.com/logo_v2_dark.png"
+             width="64" alt="Runable">
+        <br>
+        <strong>Runable</strong>
+      </a>
+      <br>
+      <sub>AI-powered workspace for everyone.</sub>
+    </td>
+    <td align="center" width="33%">
+      <a href="https://firecrawl.link/david-clzd">
+        <img src="https://firecrawl.vercel.app/brand/firecrawl-logo.png"
+             width="64" alt="Firecrawl">
+        <br>
+        <strong>Firecrawl</strong>
+      </a>
+      <br>
+      <sub>Web data API for AI agents.</sub>
+      <sub>🎁 New users get 10% off for their first purchase</sub>
+    </td>
+  </tr>
+</table>
+
+### Standard Sponsors
+
+<p align="center">
+  <a href="https://github.com/oslook/cursor-ai-downloads/discussions">
+    <img src="./assets/sponsors/standard-placeholder.svg"
+         width="48" height="48" alt="Become a Sponsor">
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/oslook/cursor-ai-downloads/discussions">
+    <strong>Become a Sponsor →</strong>
+  </a>
+  <br>
+  <sub>Promote your product and support the development of this project.</sub>
+</p>
+
+<sub>Some links above are affiliate links.</sub>
 
 ---
 
