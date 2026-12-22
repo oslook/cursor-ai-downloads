@@ -3,7 +3,7 @@
 </p>
 
 <h1 align="center">Cursor AI's Official Download Links</h1>
-
+<p align="center">Cursor is now Grok Build.</p>
 <p align="center"><strong>The most comprehensive official download link for Cursor AI versions on GitHub, making it easy for you to update and choose any version. 🚀</strong></p>
 
 <p align="center">
